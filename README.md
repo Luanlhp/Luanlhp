@@ -60,20 +60,6 @@ Hi, I'm **Trần Ngọc Luân**, a Computer Engineering student.
 
 <br/>
 
-**Other repositories**
-
-<a href="https://github.com/Luanlhp/CO3068-LAB-REPORT">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Luanlhp&repo=CO3068-LAB-REPORT&theme=dark&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9" />
-</a>
-<a href="https://github.com/Luanlhp/drawwithsang">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Luanlhp&repo=drawwithsang&theme=dark&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9" />
-</a>
-<a href="https://github.com/Luanlhp/diem-app">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Luanlhp&repo=diem-app&theme=dark&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9" />
-</a>
-
-<br/><br/>
-
 ## 05 &nbsp;/&nbsp; Contact
 
 [![Email](https://img.shields.io/badge/Email-tnluan1911%40gmail.com-00E5FF?style=flat-square&logo=gmail&logoColor=black&labelColor=0D1117)](mailto:tnluan1911@gmail.com)
