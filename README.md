@@ -34,18 +34,7 @@ Hi, I'm **Trần Ngọc Luân**, a Computer Engineering student.
 
 <br/>
 
-## 03 &nbsp;/&nbsp; Currently Learning
-
-| Topic | Goal |
-|:--|:--|
-| **SoC Fundamentals** | Understand how CPU, memory, and peripherals work together on one chip |
-| **AI Accelerator** | Learn how custom hardware can run neural networks faster |
-| **Edge AI** | Learn how to run AI on small, low-power devices |
-| **ASIC / FPGA Flow** | Go from RTL code to a working design |
-
-<br/>
-
-## 04 &nbsp;/&nbsp; Projects
+## 03 &nbsp;/&nbsp; Projects
 
 **Two-Road Traffic Light System on STM32** (Microprocessor course project at HCMUT, team of 3)
 
@@ -76,7 +65,7 @@ Hi, I'm **Trần Ngọc Luân**, a Computer Engineering student.
 
 <br/>
 
-## 05 &nbsp;/&nbsp; Contact
+## 04 &nbsp;/&nbsp; Contact
 
 [![Email](https://img.shields.io/badge/Email-tnluan1911%40gmail.com-00E5FF?style=flat-square&logo=gmail&logoColor=black&labelColor=0D1117)](mailto:tnluan1911@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-tran--ngoc--luan-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0D1117)](https://www.linkedin.com/in/tran-ngoc-luan/)
