@@ -60,7 +60,7 @@ Hi, I'm **Trần Ngọc Luân**, a Computer Engineering student.
 - Tools: Verilog, Vivado.
 
 <a href="https://github.com/Luanlhp/VeriRISC-8bits-data-Processor">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Luanlhp&repo=VeriRISC-8bits-data-Processor&theme=dark&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Luanlhp&repo=VeriRISC-8bits-data-Processor&theme=dark&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9&v=2" />
 </a>
 
 <br/>
