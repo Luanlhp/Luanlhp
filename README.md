@@ -47,20 +47,6 @@ Hi, I'm **Trần Ngọc Luân**, a Computer Engineering student.
 
 ## 04 &nbsp;/&nbsp; Projects
 
-**Stroke Risk Prediction** (Machine Learning course project at HCMUT, team of 4)
-
-- Predicts stroke risk from patient data such as age, glucose level, and BMI.
-- Compares **Decision Tree** and **Random Forest**.
-- Handles imbalanced data with **SMOTENC**, placed inside a pipeline to avoid data leakage.
-- Tunes models with GridSearchCV and RandomizedSearchCV.
-- Tools: Python, scikit-learn, pandas.
-
-<a href="https://github.com/MLana-protoSignal/CO3117-Assignment-BTL_11">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MLana-protoSignal&repo=CO3117-Assignment-BTL_11&theme=dark&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9" />
-</a>
-
-<br/>
-
 **Two-Road Traffic Light System on STM32** (Microprocessor course project at HCMUT, team of 3)
 
 - Controls the traffic lights of a 2-road intersection on an STM32 Nucleo-F103RB board (ARM Cortex-M3).
@@ -72,6 +58,20 @@ Hi, I'm **Trần Ngọc Luân**, a Computer Engineering student.
 
 <a href="https://github.com/MLana-protoSignal/CO3009-Assignment">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=MLana-protoSignal&repo=CO3009-Assignment&theme=dark&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9" />
+</a>
+
+<br/>
+
+**Stroke Risk Prediction** (Machine Learning course project at HCMUT, team of 4)
+
+- Predicts stroke risk from patient data such as age, glucose level, and BMI.
+- Compares **Decision Tree** and **Random Forest**.
+- Handles imbalanced data with **SMOTENC**, placed inside a pipeline to avoid data leakage.
+- Tunes models with GridSearchCV and RandomizedSearchCV.
+- Tools: Python, scikit-learn, pandas.
+
+<a href="https://github.com/MLana-protoSignal/CO3117-Assignment-BTL_11">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MLana-protoSignal&repo=CO3117-Assignment-BTL_11&theme=dark&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9" />
 </a>
 
 <br/>
