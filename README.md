@@ -30,6 +30,7 @@ Hi, I'm **Trần Ngọc Luân**, a Computer Engineering student.
 ![Verilog](https://img.shields.io/badge/Verilog-0F7CC0?style=flat-square&labelColor=0D1117)
 ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-0050D0?style=flat-square&labelColor=0D1117)
 ![Vivado](https://img.shields.io/badge/AMD_Vivado-E8312F?style=flat-square&labelColor=0D1117)
+![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&labelColor=0D1117)
 
 <br/>
 
@@ -56,6 +57,21 @@ Hi, I'm **Trần Ngọc Luân**, a Computer Engineering student.
 
 <a href="https://github.com/MLana-protoSignal/CO3117-Assignment-BTL_11">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=MLana-protoSignal&repo=CO3117-Assignment-BTL_11&theme=dark&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9" />
+</a>
+
+<br/>
+
+**Two-Road Traffic Light System on STM32** (Microprocessor course project at HCMUT, team of 3)
+
+- Controls the traffic lights of a 2-road intersection on an STM32 Nucleo-F103RB board (ARM Cortex-M3).
+- Has 3 modes: Auto, Manual, and Time Setting, using buttons to switch between them.
+- Shows light status, temperature, and humidity on a 16x2 LCD (I2C) with a DHT20 sensor.
+- Built with a cooperative scheduler and software timers, plus finite state machines (FSM) independent from the hardware layer.
+- My part: designed and implemented the state machines.
+- Tools: C, STM32, GPIO, I2C.
+
+<a href="https://github.com/MLana-protoSignal/CO3009-Assignment">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MLana-protoSignal&repo=CO3009-Assignment&theme=dark&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9" />
 </a>
 
 <br/>
