@@ -23,7 +23,7 @@ Hi, I'm **Trần Ngọc Luân**, a Computer Engineering student.
 
 ## 02 &nbsp;/&nbsp; Languages and Tools
 
-<img src="https://skillicons.dev/icons?i=c,cpp,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=c,cpp,py,linux&theme=dark" />
 
 <br/>
 
@@ -45,6 +45,22 @@ Hi, I'm **Trần Ngọc Luân**, a Computer Engineering student.
 <br/>
 
 ## 04 &nbsp;/&nbsp; Projects
+
+**Stroke Risk Prediction** (Machine Learning course project at HCMUT, team of 4)
+
+- Predicts stroke risk from patient data such as age, glucose level, and BMI.
+- Compares **Decision Tree** and **Random Forest**.
+- Handles imbalanced data with **SMOTENC**, placed inside a pipeline to avoid data leakage.
+- Tunes models with GridSearchCV and RandomizedSearchCV.
+- Tools: Python, scikit-learn, pandas.
+
+<a href="https://github.com/MLana-protoSignal/CO3117-Assignment-BTL_11">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MLana-protoSignal&repo=CO3117-Assignment-BTL_11&theme=dark&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9" />
+</a>
+
+<br/>
+
+**Other repositories**
 
 <a href="https://github.com/Luanlhp/CO3068-LAB-REPORT">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Luanlhp&repo=CO3068-LAB-REPORT&theme=dark&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9" />
