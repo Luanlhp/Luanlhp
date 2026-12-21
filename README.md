@@ -2,14 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:003B46,100:00E5FF&height=220&section=header&text=Tr%E1%BA%A7n%20Ng%E1%BB%8Dc%20Lu%C3%A2n&fontSize=44&fontColor=00E5FF&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20%E2%80%A2%20ASIC%20%2F%20FPGA%20%E2%80%A2%20SoC&descAlignY=60&descSize=18&descColor=C9D1D9" width="100%" />
 
-<a href="https://github.com/USERNAME">
+<a href="https://github.com/Luanlhp">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=600&lines=Computer+Engineering+student;ASIC+%2F+FPGA+design;SoC+architecture;Learning+AI+Accelerator+and+Edge+AI" alt="Typing SVG" />
 </a>
-
-<br/><br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=USERNAME&label=Views&color=00b8d4&style=flat-square)
-![Followers](https://img.shields.io/github/followers/USERNAME?style=flat-square&color=00b8d4&logo=github&labelColor=0D1117)
 
 </div>
 
@@ -51,25 +46,22 @@ Hi, I'm **Trần Ngọc Luân**, a Computer Engineering student.
 
 ## 04 &nbsp;/&nbsp; Projects
 
-<a href="https://github.com/USERNAME/REPO-1">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=USERNAME&repo=REPO-1&theme=dark&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9" />
+<a href="https://github.com/Luanlhp/CO3068-LAB-REPORT">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Luanlhp&repo=CO3068-LAB-REPORT&theme=dark&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9" />
 </a>
-<a href="https://github.com/USERNAME/REPO-2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=USERNAME&repo=REPO-2&theme=dark&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9" />
+<a href="https://github.com/Luanlhp/drawwithsang">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Luanlhp&repo=drawwithsang&theme=dark&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9" />
+</a>
+<a href="https://github.com/Luanlhp/diem-app">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Luanlhp&repo=diem-app&theme=dark&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9" />
 </a>
 
 <br/><br/>
 
-## 05 &nbsp;/&nbsp; GitHub Stats
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=C9D1D9&langs_count=6" />
-
-<br/><br/>
-
-## 06 &nbsp;/&nbsp; Contact
+## 05 &nbsp;/&nbsp; Contact
 
 [![Email](https://img.shields.io/badge/Email-tnluan1911%40gmail.com-00E5FF?style=flat-square&logo=gmail&logoColor=black&labelColor=0D1117)](mailto:tnluan1911@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-tran--ngoc--luan-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0D1117)](https://www.linkedin.com/in/tran-ngoc-luan/)
 
 <br/>
 
