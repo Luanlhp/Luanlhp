@@ -51,6 +51,20 @@ Hi, I'm **Trần Ngọc Luân**, a Computer Engineering student.
 
 <br/>
 
+**VeriRISC 8-bit Processor** (Digital design course project at HCMUT)
+
+- Designs a simple RISC CPU with a 3-bit opcode and 5-bit operands (8 instructions, 32 memory addresses), written in Verilog.
+- Includes the main blocks: program counter, address mux, memory, instruction register, accumulator, ALU, and a state-machine controller.
+- Runs a fetch, decode, and execute cycle, and stops on the HALT instruction.
+- Targets an FPGA board (Arty-Z7), with a testbench for each block.
+- Tools: Verilog, Vivado.
+
+<a href="https://github.com/Luanlhp/VeriRISC-8bits-data-Processor">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Luanlhp&repo=VeriRISC-8bits-data-Processor&theme=dark&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9" />
+</a>
+
+<br/>
+
 **Stroke Risk Prediction** (Machine Learning course project at HCMUT, team of 4)
 
 - Predicts stroke risk from patient data such as age, glucose level, and BMI.
